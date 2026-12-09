@@ -1,0 +1,15 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+artifacts/*
+!artifacts/pilot/
+artifacts/pilot/*
+!artifacts/pilot/lstm.pt
+!artifacts/pilot/rugpt/
+artifacts/pilot/rugpt/*
+!artifacts/pilot/rugpt/final/
+report/preview/
+*.aux
+*.log
+*.out

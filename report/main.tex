@@ -1,0 +1,67 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T2A,T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath,amssymb,graphicx,hyperref}
+\usepackage[margin=2.5cm]{geometry}
+\title{FindLawHelper: A Pilot Study of Russian Administrative-Law Question Answering}
+\author{Ilya Sokolov}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study question answering over the Russian Code of Administrative Offences (CAO) and revisit FindLawHelper, a retrieval-augmented generation prototype. We identify inconsistencies in its original data and introduce a small, source-linked synthetic pilot set. The pilot is intended for methodological testing, not for estimating real-world legal reliability. Code and the original project are available at \url{https://github.com/Summit2/LawHelper}; the new local material must be uploaded before submission.
+\end{abstract}
+\section{Introduction}
+Finding the applicable legal provision is difficult for a non-specialist. Retrieval-augmented generation (RAG) combines a search system with a text generator, potentially making the legal basis of an answer easier to inspect. Here we study Russian administrative-law questions. Answers can depend on the date and facts of a case; retrieved text and generated answers therefore require verification. Our contribution is a documented pilot set with links to individual provisions and a split by underlying legal fact.
+\subsection{Team}
+Ilya Sokolov created the original project. The present revision was prepared with coding-assistant support.
+\section{Related Work}
+Lewis et al.~\cite{lewis2020} combine a dense retriever and a generator and report state-of-the-art results on three open-domain question-answering tasks in their setting. Their datasets and language differ from ours, so those results are not directly comparable. LegalBench-RAG~\cite{pipitone2024} isolates legal retrieval and evaluates precise evidence selection; its legal texts and task differ from Russian administrative law. Legal RAG Bench~\cite{legalrag2026} uses 4,876 passages and 100 expert-written questions on Victorian criminal law and reports that retrieval is a major driver of its end-to-end results. These studies motivate evaluating both retrieval and answer generation; none establishes a score on our pilot set. LoRA~\cite{hu2021} adapts pretrained models through low-rank weight updates, reducing the number of trainable parameters.
+\section{Model Description}
+The original prototype uses a Russian sentence encoder and FAISS to retrieve fragments from a local legal corpus, then supplies them to a generator. Its proposed generator is ruGPT-3-medium, adapted with LoRA; an LSTM provides a recurrent baseline. Retrieval alone does not guarantee that the selected passage is current or that a generated legal statement is correct. The new pilot isolates question-to-answer generation and should not be described as a completed end-to-end RAG evaluation.
+\section{Dataset}
+The original local files contain 77 training and 10 test examples. Their provenance and legal correctness were not established in this revision; for example, an old example gives an outdated fine for speeding. They are retained separately and are not mixed into the new pilot. The local law corpus also lacks a verified edition date.
+
+For the pilot, we selected 10 distinct legal facts from publicly accessible provisions, checked against the edition effective 3 November 2026, and manually authored three synthetic questions per fact. Every record stores a source URL, fact identifier, checking date and answer. Sources include Articles 1.5, 2.1--2.3, 2.7, 3.4, 12.9 and 25.1 of the CAO~\cite{sources}. The facts were randomly split with seed 42 before question expansion. A fact and its paraphrases occur in exactly one split; however, different facts can belong to the same article, so this is not an article-disjoint split. The small curated set is not representative of actual users or the whole Code.
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrr}\hline
+& Train & Validation & Test\\\hline
+Legal facts & 7 & 1 & 2\\
+Questions & 21 & 3 & 6\\\hline
+\end{tabular}
+\caption{Pilot dataset; three paraphrased questions per fact.}
+\end{table}
+\section{Experiments}
+\subsection{Metrics}
+ROUGE and BLEU measure lexical overlap, not legal correctness. Article and fine accuracy, retrieval recall and manual review of factual grounding should also be measured when enough annotated examples are available. The three paraphrases per fact are correlated; treating six test questions as six independent legal facts would overstate the evidence.
+\subsection{Experiment Setup}
+The pilot uses the fact-disjoint split above and seed 42. A character-level two-layer LSTM with 128-dimensional embeddings and hidden size 256 was trained on CPU for 40 epochs using Adam at learning rate 0.001. The checkpoint with lowest validation loss was selected (epoch 6). The LSTM predicts the full question-answer character sequence. We fine-tuned pretrained ruGPT-3-medium on an RTX 4060 Ti using LoRA (rank 8, alpha 32, dropout 0.1), learning rate $5\times10^{-5}$, batch size 1, gradient accumulation 4 and a 256-token limit. The run completed 50 steps (9.52 epochs); the best validation checkpoint was selected. Generator decoding was greedy, capped at 300 characters for LSTM and 100 tokens for ruGPT. The validation set has only one fact, so model selection is highly unstable. These pilot experiments do not use retrieved statutory context.
+\subsection{Baselines}
+The lexical baseline returns the answer associated with the most similar training question, using character 2--5-gram TF-IDF and cosine similarity. It, LSTM and ruGPT were evaluated on the same test examples.
+\section{Results}
+Table~\ref{tab:pilot} reports a preliminary comparison. ROUGE uses Unicode word tokenization and macro-averaged per-question F1; BLEU is corpus SacreBLEU with 13a tokenization, on a 0--100 scale. The near-duplicate test paraphrases are correlated and only two legal facts are represented. The LSTM validation loss increased after epoch 6, consistent with overfitting. These numbers do not establish legal correctness or reliable relative performance.
+For example, when asked to define an administrative offence, the lexical baseline returned an answer about intent under Article 2.2, the LSTM produced a fragment referring to Article 1.5, and ruGPT incorrectly defined the concept as a particular traffic violation and repeated its answer. All miss the requested definition under Article 2.1. The individual Russian outputs are preserved in the evaluation JSON.
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrr}\hline
+Method & ROUGE-1 F1 & ROUGE-L F1 & BLEU\\\hline
+TF-IDF & 0.293 & 0.264 & 13.01\\
+Character LSTM & 0.256 & 0.256 & 3.62\\\hline
+ruGPT-3-medium + LoRA & 0.135 & 0.121 & 1.59\\\hline
+\end{tabular}
+\caption{Preliminary results on six questions from two held-out facts.}
+\label{tab:pilot}
+\end{table}
+The original report lists ROUGE-1 of 0.1322 for ruGPT and 0.1178 for LSTM, and BLEU of 0.2083 and 0.0806, respectively. The underlying per-example outputs, exact metric configuration and run logs were not found in the supplied local files, so these numbers are historical, unverified and not comparable to Table~\ref{tab:pilot}. No SOTA claim is supported by this pilot.
+\section{Conclusion}
+We documented the original project and built a source-linked, fact-disjoint pilot. Its small size and synthetic formulation prevent broad conclusions. Future work should expand the verified corpus, evaluate retrieval separately, check legal accuracy with expert review, and reproduce all model comparisons.
+\begin{thebibliography}{9}
+\bibitem{lewis2020} Lewis et al. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS, 2020. \url{https://arxiv.org/abs/2005.11401}
+\bibitem{pipitone2024} Pipitone and Alami. LegalBench-RAG: A Benchmark for Retrieval-Augmented Generation in the Legal Domain. 2024. \url{https://arxiv.org/abs/2408.10343}
+\bibitem{legalrag2026} Legal RAG Bench: an end-to-end benchmark for legal RAG. 2026. \url{https://arxiv.org/abs/2603.01710}
+\bibitem{hu2021} Hu et al. LoRA: Low-Rank Adaptation of Large Language Models. 2021. \url{https://arxiv.org/abs/2106.09685}
+\bibitem{sources} Code of Administrative Offences of the Russian Federation, source links and access date in \texttt{data/source\_facts.json}; e.g. Article 12.9: \url{https://www.consultant.ru/document/cons_doc_LAW_34661/85ebd6cb5138b31da96b1488716a764c41d50496/}.
+\end{thebibliography}
+\end{document}

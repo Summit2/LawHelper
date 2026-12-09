@@ -1,0 +1,68 @@
+[
+  {
+    "id": "2.1_definition_0",
+    "group_id": "2.1_definition",
+    "instruction": "Что такое административное правонарушение?",
+    "input": "",
+    "output": "Административное правонарушение — противоправное виновное действие или бездействие физического или юридического лица, за которое установлена административная ответственность (часть 1 статьи 2.1 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/f214c94ac8d077460330dbe4ab3d6677b3635a79/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "2.1_definition_1",
+    "group_id": "2.1_definition",
+    "instruction": "Как КоАП определяет административное правонарушение?",
+    "input": "",
+    "output": "Административное правонарушение — противоправное виновное действие или бездействие физического или юридического лица, за которое установлена административная ответственность (часть 1 статьи 2.1 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/f214c94ac8d077460330dbe4ab3d6677b3635a79/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "2.1_definition_2",
+    "group_id": "2.1_definition",
+    "instruction": "Какое действие считается административным правонарушением?",
+    "input": "",
+    "output": "Административное правонарушение — противоправное виновное действие или бездействие физического или юридического лица, за которое установлена административная ответственность (часть 1 статьи 2.1 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/f214c94ac8d077460330dbe4ab3d6677b3635a79/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "2.3_age_0",
+    "group_id": "2.3_age",
+    "instruction": "С какого возраста наступает административная ответственность?",
+    "input": "",
+    "output": "Административной ответственности подлежит лицо, достигшее к моменту совершения правонарушения 16 лет (часть 1 статьи 2.3 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/2244fcd3b7b86a331a75c3b551f4f6057c363ccb/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "2.3_age_1",
+    "group_id": "2.3_age",
+    "instruction": "Во сколько лет лицо может нести административную ответственность?",
+    "input": "",
+    "output": "Административной ответственности подлежит лицо, достигшее к моменту совершения правонарушения 16 лет (часть 1 статьи 2.3 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/2244fcd3b7b86a331a75c3b551f4f6057c363ccb/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "2.3_age_2",
+    "group_id": "2.3_age",
+    "instruction": "Какой возраст указан в статье 2.3 КоАП РФ?",
+    "input": "",
+    "output": "Административной ответственности подлежит лицо, достигшее к моменту совершения правонарушения 16 лет (часть 1 статьи 2.3 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/2244fcd3b7b86a331a75c3b551f4f6057c363ccb/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  }
+]

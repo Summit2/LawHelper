@@ -1,14 +1,29 @@
 # FindLawHelper
 
+> Обновление от декабря 2026: добавлен небольшой экспериментальный датасет с источниками, а также новые скрипты обучения и оценки. Старые примеры и приведённые ниже исторические метрики не проверены и могут содержать устаревшие правовые сведения. Актуальный отчёт и описание ограничений находятся в `report/main.tex` и `report/main.pdf`.
+
+### Воспроизведение пилотного эксперимента в WSL
+
+```bash
+uv venv --python 3.11 ~/.cache/lawhelper-venv
+uv pip install --python ~/.cache/lawhelper-venv/bin/python --default-index https://pypi.org/simple -r requirements-pilot.txt
+~/.cache/lawhelper-venv/bin/python scripts/prepare_pilot.py
+~/.cache/lawhelper-venv/bin/python scripts/train_pilot.py lstm
+~/.cache/lawhelper-venv/bin/python scripts/train_pilot.py gpt
+~/.cache/lawhelper-venv/bin/python scripts/evaluate_pilot.py
+```
+
+Обучение ruGPT требует загрузки исходной модели с Hugging Face и подходящей GPU. Артефакты записываются в `artifacts/pilot/`, примеры ответов и журналы выполненных запусков сохранены в `results/pilot/`. Новая выборка описана в `data/pilot/README.md`. Разбиение выполнено по фактам, а не по статьям. Всего в тесте шесть вопросов об одном из двух фактов; это недостаточно для надёжной оценки качества или утверждения о SOTA. Модели могут выдавать неправильные юридические ответы.
+
 RAG-система для поиска ответов в Кодексе об административных правонарушениях (КоАП РФ). Система отвечает на вопросы пользователей, используя информацию из текста закона.
 
-## Быстрый старт
+## 🚀 Быстрый старт
 
 ### Установка
 ```bash
 # Клонируйте репозиторий
-git clone github.com/Summit2/LawHelper
-cd github.com/Summit2/LawHelper
+git clone <ваш-репозиторий>
+cd <папка-проекта>
 
 # Установите зависимости
 pip install -r requirements.txt
@@ -20,7 +35,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-##  Пример использования
+## 💬 Пример использования
 
 Система загружает текст КоАП, строит поисковый индекс и отвечает на вопросы:
 
@@ -39,7 +54,7 @@ python main.py
 | ROUGE-1 | **0.1322** | 0.1178 |
 | BLEU    | **0.2083** | 0.0806 |
 
-## Дополнительные скрипты
+## 🔧 Дополнительные скрипты
 
 ```bash
 # Обучение модели

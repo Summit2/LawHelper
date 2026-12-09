@@ -1,0 +1,233 @@
+[
+  {
+    "id": "2.2_intent_0",
+    "group_id": "2.2_intent",
+    "instruction": "Когда административное правонарушение считается умышленным?",
+    "input": "",
+    "output": "Умышленным признается правонарушение, когда лицо осознавало противоправность, предвидело вредные последствия и желало их наступления, сознательно допускало их либо относилось к ним безразлично (часть 1 статьи 2.2 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/fdb453956fb6db1f42b56501e8ccebc1fdc500ed/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "2.2_intent_1",
+    "group_id": "2.2_intent",
+    "instruction": "Как определяется умысел в КоАП РФ?",
+    "input": "",
+    "output": "Умышленным признается правонарушение, когда лицо осознавало противоправность, предвидело вредные последствия и желало их наступления, сознательно допускало их либо относилось к ним безразлично (часть 1 статьи 2.2 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/fdb453956fb6db1f42b56501e8ccebc1fdc500ed/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "2.2_intent_2",
+    "group_id": "2.2_intent",
+    "instruction": "Что характеризует умышленную форму вины по статье 2.2?",
+    "input": "",
+    "output": "Умышленным признается правонарушение, когда лицо осознавало противоправность, предвидело вредные последствия и желало их наступления, сознательно допускало их либо относилось к ним безразлично (часть 1 статьи 2.2 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/fdb453956fb6db1f42b56501e8ccebc1fdc500ed/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "1.5_innocence_0",
+    "group_id": "1.5_innocence",
+    "instruction": "Когда лицо считается невиновным по КоАП?",
+    "input": "",
+    "output": "Лицо считается невиновным, пока его вина не доказана в установленном порядке и не установлена вступившим в законную силу постановлением по делу (часть 2 статьи 1.5 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/c4e643d138637f4eafb763d628fc44ef99c71a15/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "1.5_innocence_1",
+    "group_id": "1.5_innocence",
+    "instruction": "Что означает презумпция невиновности при рассмотрении административного дела?",
+    "input": "",
+    "output": "Лицо считается невиновным, пока его вина не доказана в установленном порядке и не установлена вступившим в законную силу постановлением по делу (часть 2 статьи 1.5 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/c4e643d138637f4eafb763d628fc44ef99c71a15/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "1.5_innocence_2",
+    "group_id": "1.5_innocence",
+    "instruction": "До какого момента лицо считается невиновным?",
+    "input": "",
+    "output": "Лицо считается невиновным, пока его вина не доказана в установленном порядке и не установлена вступившим в законную силу постановлением по делу (часть 2 статьи 1.5 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/c4e643d138637f4eafb763d628fc44ef99c71a15/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "1.5_doubt_0",
+    "group_id": "1.5_doubt",
+    "instruction": "В чью пользу толкуются неустранимые сомнения в виновности?",
+    "input": "",
+    "output": "Неустранимые сомнения в виновности лица толкуются в его пользу (часть 4 статьи 1.5 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/c4e643d138637f4eafb763d628fc44ef99c71a15/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "1.5_doubt_1",
+    "group_id": "1.5_doubt",
+    "instruction": "Как решают неустранимые сомнения в вине лица?",
+    "input": "",
+    "output": "Неустранимые сомнения в виновности лица толкуются в его пользу (часть 4 статьи 1.5 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/c4e643d138637f4eafb763d628fc44ef99c71a15/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "1.5_doubt_2",
+    "group_id": "1.5_doubt",
+    "instruction": "Что говорит КоАП о неустранимых сомнениях в виновности?",
+    "input": "",
+    "output": "Неустранимые сомнения в виновности лица толкуются в его пользу (часть 4 статьи 1.5 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/c4e643d138637f4eafb763d628fc44ef99c71a15/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "12.9_20_40_0",
+    "group_id": "12.9_20_40",
+    "instruction": "Какой штраф за превышение скорости более чем на 20 и до 40 км/ч?",
+    "input": "",
+    "output": "За превышение установленной скорости более чем на 20, но не более чем на 40 км/ч предусмотрен штраф 750 рублей (часть 2 статьи 12.9 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/85ebd6cb5138b31da96b1488716a764c41d50496/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "12.9_20_40_1",
+    "group_id": "12.9_20_40",
+    "instruction": "Что грозит за превышение установленной скорости на 30 км/ч?",
+    "input": "",
+    "output": "За превышение установленной скорости более чем на 20, но не более чем на 40 км/ч предусмотрен штраф 750 рублей (часть 2 статьи 12.9 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/85ebd6cb5138b31da96b1488716a764c41d50496/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "12.9_20_40_2",
+    "group_id": "12.9_20_40",
+    "instruction": "Какое наказание предусмотрено частью 2 статьи 12.9 КоАП?",
+    "input": "",
+    "output": "За превышение установленной скорости более чем на 20, но не более чем на 40 км/ч предусмотрен штраф 750 рублей (часть 2 статьи 12.9 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/85ebd6cb5138b31da96b1488716a764c41d50496/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "3.4_warning_0",
+    "group_id": "3.4_warning",
+    "instruction": "В какой форме выносится административное предупреждение?",
+    "input": "",
+    "output": "Предупреждение выносится в письменной форме (часть 1 статьи 3.4 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/080d25276289006c381505fe470f240608f4ad77/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "3.4_warning_1",
+    "group_id": "3.4_warning",
+    "instruction": "Как оформляется предупреждение по КоАП?",
+    "input": "",
+    "output": "Предупреждение выносится в письменной форме (часть 1 статьи 3.4 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/080d25276289006c381505fe470f240608f4ad77/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "3.4_warning_2",
+    "group_id": "3.4_warning",
+    "instruction": "Устно или письменно выносится предупреждение по статье 3.4?",
+    "input": "",
+    "output": "Предупреждение выносится в письменной форме (часть 1 статьи 3.4 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/080d25276289006c381505fe470f240608f4ad77/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "25.1_rights_0",
+    "group_id": "25.1_rights",
+    "instruction": "Какие права есть у лица, в отношении которого ведется административное дело?",
+    "input": "",
+    "output": "Лицо вправе знакомиться с материалами дела, давать объяснения, представлять доказательства, заявлять ходатайства и отводы и пользоваться помощью защитника (часть 1 статьи 25.1 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/0147088a5497571bd1de83d7a7f6ce9ea7504a22/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "25.1_rights_1",
+    "group_id": "25.1_rights",
+    "instruction": "Может ли привлекаемое лицо знакомиться с материалами дела и пользоваться защитником?",
+    "input": "",
+    "output": "Лицо вправе знакомиться с материалами дела, давать объяснения, представлять доказательства, заявлять ходатайства и отводы и пользоваться помощью защитника (часть 1 статьи 25.1 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/0147088a5497571bd1de83d7a7f6ce9ea7504a22/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "25.1_rights_2",
+    "group_id": "25.1_rights",
+    "instruction": "Какие процессуальные права предусмотрены статьей 25.1 КоАП?",
+    "input": "",
+    "output": "Лицо вправе знакомиться с материалами дела, давать объяснения, представлять доказательства, заявлять ходатайства и отводы и пользоваться помощью защитника (часть 1 статьи 25.1 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/0147088a5497571bd1de83d7a7f6ce9ea7504a22/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "12.9_40_60_0",
+    "group_id": "12.9_40_60",
+    "instruction": "Какой штраф за превышение скорости более чем на 40 и до 60 км/ч?",
+    "input": "",
+    "output": "За превышение установленной скорости более чем на 40, но не более чем на 60 км/ч предусмотрен штраф от 1500 до 2250 рублей (часть 3 статьи 12.9 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/85ebd6cb5138b31da96b1488716a764c41d50496/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "12.9_40_60_1",
+    "group_id": "12.9_40_60",
+    "instruction": "Что грозит за превышение установленной скорости на 50 км/ч?",
+    "input": "",
+    "output": "За превышение установленной скорости более чем на 40, но не более чем на 60 км/ч предусмотрен штраф от 1500 до 2250 рублей (часть 3 статьи 12.9 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/85ebd6cb5138b31da96b1488716a764c41d50496/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  },
+  {
+    "id": "12.9_40_60_2",
+    "group_id": "12.9_40_60",
+    "instruction": "Какое наказание предусмотрено частью 3 статьи 12.9 КоАП?",
+    "input": "",
+    "output": "За превышение установленной скорости более чем на 40, но не более чем на 60 км/ч предусмотрен штраф от 1500 до 2250 рублей (часть 3 статьи 12.9 КоАП РФ).",
+    "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/85ebd6cb5138b31da96b1488716a764c41d50496/",
+    "source_checked_at": "2026-12-07",
+    "source_edition": "2026-11-03",
+    "generation": "manually authored synthetic paraphrase"
+  }
+]
